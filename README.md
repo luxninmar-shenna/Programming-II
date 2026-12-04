@@ -40,3 +40,5 @@ throughout the semester.
 
 This repository serves as my official submission
 repository for Programming II.
+
+Week 1 Hands-On Activity Completed.
