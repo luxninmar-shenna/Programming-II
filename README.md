@@ -1,22 +1,18 @@
-# Programming II – Weekly Laboratory Activities
+# Programming II - Weekly Laboratory Activities
 
 ## Student Information
 
-- **Name:** Nina Mae M. Dalangon
-- **Course:** Bachelor of Science in Information Technology
-- **Year Level:** 1st Year
-- **Section:** BSIT-IA 
-- **Subject:** Programming II
-- **Term:** Prelim
-- **Academic Year:** 2026–2027
+- Name: Your Name
+- Course: BS Information Technology
+- Year Level: First Year
+- Section: BSIT-IA
+- Subject: Programming II
 
 ## Repository Description
 
 This repository contains my weekly laboratory activities,
-programming exercises, and projects for Programming II.
-
-It will serve as my official repository for submitting
-academic requirements throughout the semester.
+programming exercises, and projects for Programming II
+throughout the semester.
 
 ## Technologies Used
 
@@ -29,19 +25,18 @@ academic requirements throughout the semester.
 ## Laboratory Activities
 
 ### Prelim
-- Week 01 – GitHub Workflow and Student Academic Dashboard
+- Week 01 - Programming II Orientation and GitHub Workflow
 
 ### Midterm
-- To be updated
+- To be added
 
 ### Semi-Final
-- To be updated
+- To be added
 
 ### Final
-- To be updated
+- To be added
 
-## Developer
+## Purpose
 
-Nina Mae M. Dalangon
-
-BSIT – 1st Year
+This repository serves as my official submission
+repository for Programming II.
