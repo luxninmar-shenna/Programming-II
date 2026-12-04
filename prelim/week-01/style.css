@@ -1,0 +1,285 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #1e3a8a;
+    text-decoration: none;
+    padding: 15px 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* MAIN SECTIONS */
+.section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    color: #1e3a8a;
+    font-size: 23px;
+    margin-bottom: 20px;
+    border-left: 5px solid #2563eb;
+    padding-left: 12px;
+}
+
+/* STUDENT INFORMATION */
+.student-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    background-color: #eff6ff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.student-card p {
+    margin: 10px 0;
+}
+
+/* OVERVIEW CARDS */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.overview-card {
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+}
+
+.overview-card h3 {
+    font-size: 32px;
+}
+
+.overview-card p {
+    font-size: 14px;
+}
+
+.blue {
+    background-color: #2563eb;
+}
+
+.purple {
+    background-color: #7c3aed;
+}
+
+.orange {
+    background-color: #ea580c;
+}
+
+.green {
+    background-color: #16a34a;
+}
+
+/* TABLES */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 13px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #dbe2ea;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+tfoot th {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+/* DAY HEADINGS */
+.day-heading {
+    color: #2563eb;
+    margin: 25px 0 12px;
+    font-size: 18px;
+}
+
+/* ANNOUNCEMENTS */
+.announcement {
+    background-color: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+}
+
+.announcement h3 {
+    color: #1e3a8a;
+    margin-bottom: 5px;
+}
+
+/* TASK REMINDERS */
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.pending {
+    background-color: #fff7ed;
+    border-left: 5px solid #ea580c;
+}
+
+.pending strong {
+    color: #c2410c;
+}
+
+.completed {
+    background-color: #f0fdf4;
+    border-left: 5px solid #16a34a;
+}
+
+.completed strong {
+    color: #15803d;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 35px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .student-card {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 17px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .task {
+        gap: 10px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
